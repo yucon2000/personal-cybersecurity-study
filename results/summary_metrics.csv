@@ -1,0 +1,4 @@
+Scenario,Annual_Incident_Prob_Pct,Mean_ALE_USD,Median_ALE_USD,P95_ALE_USD,Annual_Direct_Cost_USD,Annual_Time_Cost_Hrs
+Baseline (Control),43.0,318.49,0.0,1398.79,12.0,1.5
+Moderate Intervention,25.01,174.19,0.0,914.1,48.0,4.0
+Full Implementation,10.58,66.09,0.0,418.42,84.0,6.5

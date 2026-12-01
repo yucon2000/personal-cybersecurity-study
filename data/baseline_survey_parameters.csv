@@ -1,0 +1,4 @@
+scenario,mfa_adoption_rate,password_manager_rate,auto_patch_rate,encrypted_backup_rate,dns_filtering_rate,annual_time_cost_hrs,annual_tool_cost_usd
+Baseline (Control),0.28,0.22,0.45,0.19,0.08,1.5,12.0
+Moderate Intervention,0.75,0.68,0.85,0.65,0.50,4.0,48.0
+Full Implementation,0.98,0.95,0.98,0.92,0.88,6.5,84.0
